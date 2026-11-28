@@ -1,0 +1,30 @@
+# Build output directories
+build/
+build-*/
+out/
+cmake-build-*/
+.vs/
+.vscode/
+
+# Compiled binaries & intermediate artifacts
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.dll
+*.exe
+*.zip
+*.log
+
+# Keep release metadata (checksums & notes) in git; upload binaries to GitHub Releases
+!release/SHA256SUMS.txt
+!release/RELEASE_NOTES.txt
+
+# User / portable runtime data
+portable-data/
+settings.json
+settings.json.tmp
+settings.json.corrupt

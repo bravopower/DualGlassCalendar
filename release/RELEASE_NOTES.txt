@@ -1,0 +1,27 @@
+Dual Glass Calendar v1.0.0 — Release Notes
+==========================================
+
+Release Packages
+----------------
+- DualGlassCalendar-Setup-1.0.0.exe    (Per-user x64 Windows Installer via Inno Setup 6)
+- DualGlassCalendar-Portable-1.0.0.zip (Self-contained Portable ZIP with isolated portable-data\)
+
+Key Features
+------------
+- Native C++20 Win32 application using DXGI Flip-Model SwapChain, Direct2D, DirectWrite, and DirectComposition.
+- Simultaneous Gregorian and Persian (Jalali) calendar display with verified Borkowski/jalaali-js conversion.
+- Bundled Vazirmatn v33.003 font (SIL OFL 1.1) via in-memory DirectWrite Private Font Collection with RTL shaping and Persian/Latin numeral toggle.
+- Five appearance/backdrop modes: Acrylic, Mica, Mica Alt, Direct2D Glass, and Liquid Glass (optical edge refraction prototype).
+- Persistent configuration (`settings.json`) in `%APPDATA%\DualGlassCalendar\` (installed) or `.\portable-data\` (portable).
+- System tray integration, single-instance protection, Per-Monitor V2 DPI scaling, and multi-monitor recovery.
+
+System Requirements
+-------------------
+- Windows 10 version 2004 (Build 19041) or later, or Windows 11 (x64).
+- Direct3D 11 capable GPU (with automatic WARP software fallback).
+
+Version- & Hardware-Dependent Behavior
+--------------------------------------
+- Mica / Mica Alt require Windows 11 22H2 (Build 22621+); earlier builds fall back gracefully to Acrylic or Direct2D Glass.
+- Windows 10 Acrylic uses SetWindowCompositionAttribute; DWM rounded corners (DWMWCP_ROUND) require Windows 11.
+- Live Liquid Glass optical refraction uses WDA_EXCLUDEFROMCAPTURE (Win10 2004+) + IDXGIOutputDuplication; in RDP, secure/isolated desktops, or certain hybrid-GPU setups where Desktop Duplication is denied, it falls back automatically to Hybrid Acrylic + optical bezel lighting.

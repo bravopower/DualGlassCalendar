@@ -1,0 +1,39 @@
+function(dgc_apply_compiler_options target_name)
+    target_compile_definitions(${target_name}
+        PUBLIC
+            UNICODE
+            _UNICODE
+            WIN32_LEAN_AND_MEAN
+            NOMINMAX
+            WINVER=0x0A00
+            _WIN32_WINNT=0x0A00
+            NTDDI_VERSION=0x0A00000C
+    )
+
+    if(MSVC)
+        target_compile_options(${target_name}
+            PRIVATE
+                /W4
+                /WX
+                /permissive-
+                /Zc:__cplusplus
+                /utf-8
+                $<$<CONFIG:Release>:/O2>
+        )
+    elseif(MINGW)
+        target_compile_options(${target_name}
+            PRIVATE
+                -Wall
+                -Wextra
+                -Wpedantic
+                -Werror=return-type
+                -Wno-missing-field-initializers
+                $<$<CONFIG:Release>:-O2>
+        )
+        # Statically link libgcc, libstdc++, and libwinpthread so the executable only depends on Windows OS DLLs (and UCRT)
+        target_link_options(${target_name}
+            PRIVATE
+                -static
+        )
+    endif()
+endfunction()

@@ -1,0 +1,2 @@
+﻿af76cd2888e20eb84737af6c45f3ddb0656cf748e2d82a3a22b8ba2eb9664318  DualGlassCalendar-Setup-1.0.0.exe
+afccda21586332e87dacbe69c6870cc39172f6b4ffe4f5dee41be5a3a7f2d742  DualGlassCalendar-Portable-1.0.0.zip

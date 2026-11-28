@@ -1,0 +1,31 @@
+{
+  "configVersion": 1,
+  "window": {
+    "hasSavedPosition": false,
+    "x": 0,
+    "y": 0,
+    "widthDip": 396,
+    "heightDip": 412,
+    "alwaysOnTop": false,
+    "positionLocked": false,
+    "showInTaskbar": false
+  },
+  "appearance": {
+    "backdropMode": "Acrylic",
+    "tintPresetIndex": 0,
+    "sizePresetIndex": 1,
+    "opacity": 0.68,
+    "tintIntensity": 0.80,
+    "noiseIntensity": 0.045,
+    "borderOpacity": 0.26,
+    "cornerRadiusDip": 20.0,
+    "shadowIntensity": 0.55,
+    "pointerReactiveLighting": true
+  },
+  "calendar": {
+    "primarySystem": "Gregorian",
+    "firstDayOfWeek": "Sunday",
+    "persianNumerals": true,
+    "showCurrentWeekHighlight": false
+  }
+}
